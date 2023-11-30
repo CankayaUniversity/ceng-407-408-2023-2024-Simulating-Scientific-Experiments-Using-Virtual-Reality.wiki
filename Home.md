@@ -1,0 +1,8 @@
+# Welcome to the Simulating Scientific Experiments Using Virtual Reality
+> You can read all the documentation and follow the preparation process of our project here.
+## Project Description
+> The purpose of this study is to examine and analyze an educational platform developed to support secondary school students' science learning. In particular, the focus is on how this platform is enriched with virtual reality (VR) technology and how mobile and web application platforms are integrated. Addressing the limitations of traditional methods in teaching science for secondary school students is the main motivation for this study. Virtual reality technology has the potential to present students with abstract concepts through a concrete experience, enhance visual learning, and encourage student engagement. Therefore, the study examined in detail how this technology can enrich students' science learning and improve teaching materials. This study will be an important reference source for researchers and educators on how VR technology and
+digital platforms can be used to improve science education in the future.
+## This Wiki Page Includes:
+[CENG 407 Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/blob/main/Project%20Work%20Plan.pdf)
+
