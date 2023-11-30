@@ -8,4 +8,15 @@ digital platforms can be used to improve science education in the future.
 
 [CENG 407 Project Report]( )
 
+[CENG 407 Project Presentation]( )
+
+[Literature Review (LR)](https://docs.google.com/document/d/1kofpVYWsYK6_12k_DcGgTX0tNsPhpb3QF-KB0xQogVA/edit)
+
+[Software Requirement Specification (SRS)]( )
+
+[Project Web Page]( )
+
+[Software Design Description (SDD)]( )
+
+
 
