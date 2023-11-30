@@ -24,6 +24,8 @@ digital platforms can be used to improve science education in the future.
 * [Enes Yağız Yılmaz ](https://github.com/enesyagizyilmaz) - 201911074
 * [Emre Gülkanat ](https://github.com/emreglknt) - 201911028
 * [Ali Benna Ağaç](https://github.com/alibnna) - 201911001
+## Advisor
+[Murat Saran](https://github.com/msaran1923)
 
 
 
