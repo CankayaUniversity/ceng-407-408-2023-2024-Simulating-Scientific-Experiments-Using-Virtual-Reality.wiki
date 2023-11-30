@@ -17,6 +17,13 @@ digital platforms can be used to improve science education in the future.
 [Project Web Page]( )
 
 [Software Design Description (SDD)]( )
+## Team Members
+
+***
+* [Burhan Yiğit Özok ](https://github.com/yigitozok) - 201911051
+* [Enes Yağız Yılmaz ](https://github.com/enesyagizyilmaz) - 201911074
+* [Emre Gülkanat ](https://github.com/emreglknt) - 201911028
+* [Ali Benna Ağaç](https://github.com/alibnna) - 201911001
 
 
 
