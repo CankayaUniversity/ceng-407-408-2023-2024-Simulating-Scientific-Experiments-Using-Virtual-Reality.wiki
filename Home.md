@@ -12,7 +12,7 @@ digital platforms can be used to improve science education in the future.
 
 [Literature Review (LR)](https://docs.google.com/document/d/1kofpVYWsYK6_12k_DcGgTX0tNsPhpb3QF-KB0xQogVA/edit)
 
-[Software Requirement Specification (SRS)]( )
+[Software Requirement Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/wiki/SRS)
 
 [Project Web Page]( )
 
