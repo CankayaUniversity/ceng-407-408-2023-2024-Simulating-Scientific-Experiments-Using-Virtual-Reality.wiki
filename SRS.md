@@ -34,8 +34,8 @@
 6.2. Legal and Regulatory Requirements	
 7. Appendices	
 
-## 1. Introductıon
-# 1.1 Purpose
+# 1. Introductıon
+## 1.1 Purpose
 The purpose of this document is to outline the software requirements for the development of the Virtual Reality (VR) Enhanced Science Learning Platform. This platform aims to leverage VR technology to transform traditional science education methods, making learning more interactive, engaging, and accessible for secondary school students.
 
 
