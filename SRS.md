@@ -47,3 +47,14 @@ The document will adhere to standard naming conventions, terminology, and format
 ## 1.4 Intended Audience
 The primary audience for this document includes the development team responsible for implementing the VR Enhanced Science Learning Platform and project stakeholders, which may include educators, school administrators, and students.
 
+# 2. Overall Description
+## 2.1 Product Perspective
+This software will have an important place in the field of educational technologies by offering scientific laboratory simulations for secondary school students. Students develop traditional educational methodologies by offering interactive laboratory environments that they can experience with VR (Virtual Reality). This system, which can be accessed through mobile and web platforms, expands the use of technology in education and increases students' interest and understanding of scientific topics.
+
+## 2.2 Product Features
+
+**VR Laboratory Simulations**
+Main objective is to provide an immersive and interactive learning experience in a virtual reality environment.
+Functionality of the system is students can conduct various scientific experiments in a controlled, simulated VR setting. This feature simulates real-world laboratory conditions, allowing students to learn through practical experience.
+Benefits of the system are enhanced understanding of complex scientific concepts through hands-on learning and reduces the risk and cost associated with physical lab experiments.
+
