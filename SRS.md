@@ -38,4 +38,12 @@
 ## 1.1 Purpose
 The purpose of this document is to outline the software requirements for the development of the Virtual Reality (VR) Enhanced Science Learning Platform. This platform aims to leverage VR technology to transform traditional science education methods, making learning more interactive, engaging, and accessible for secondary school students.
 
+## 1.2 Scope
+The VR Enhanced Science Learning Platform will encompass a range of features, including virtual science laboratories, historical and cultural simulations, spatial physics and mathematics modules, language and culture learning experiences, simulations for skill development, and support for special education. The scope extends to both VR-specific functionalities and the integration with mobile and web applications to ensure flexibility and widespread accessibility.
+
+## 1.3 Document Conventions
+The document will adhere to standard naming conventions, terminology, and formatting guidelines for clarity and consistency.
+
+## 1.4 Intended Audience
+The primary audience for this document includes the development team responsible for implementing the VR Enhanced Science Learning Platform and project stakeholders, which may include educators, school administrators, and students.
 
