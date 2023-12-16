@@ -1,5 +1,3 @@
-# Project Work Plan
-
 **Semester:** 2023-2024
 
 **Project Name:** Simulating Scientific Experiments Using Virtual Reality
