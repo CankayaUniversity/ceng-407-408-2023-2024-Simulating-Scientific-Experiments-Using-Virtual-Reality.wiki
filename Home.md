@@ -16,7 +16,7 @@ digital platforms can be used to improve science education in the future.
 
 [Software Requirement Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/wiki/SRS)
 
-[Project Web Page](https://ensy2lmz.wixsite.com/vr-simulation)
+[Project Web Page](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/wiki/Project-Web-Page)
 
 [Software Design Description (SDD)]( )
 ## Team Members
