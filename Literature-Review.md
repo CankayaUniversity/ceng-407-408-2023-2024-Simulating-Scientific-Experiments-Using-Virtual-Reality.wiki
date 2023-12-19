@@ -145,6 +145,7 @@ Throughout the span of the conjecture time frame, the medical services portion i
 
 With a 67% revenue share, the hardware sector dominated the market in 2022. Since engineers are adding VR-based highlights to additional gadgets, the high infiltration and utilization of cell phones, tablets, and other complex electronic handheld contraptions are anticipated to help the section's development. Consoles, input/output devices, and accessories for virtual reality setups are also included in this category. Additionally, it is anticipated that Original Equipment Manufacturers (OEMs) will have more opportunities to enter the VR equipment provider market as a result of the growing use of VR headsets in a variety of settings, including theme parks, commercial applications, and other settings.
 
+
 ![Resim2](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/69dffae9-b405-48da-ab20-01b7de3f1460)
 
 Figure 2 - Global VR Market Statistics
@@ -157,6 +158,7 @@ Product prototyping makes extensive use of virtual reality technology because it
 ### Regional Insights 
 
 Asia Pacific had a revenue share of over 39% in 2022, making it the largest region. Countries like China, which are significant manufacturers and suppliers of virtual reality gear, are to blame for the expansion of the regional market. Additionally, the region is home to a large number of factories and industries that utilize VR in a variety of processes due to the automation trend. Moreover, it is guessed that Asia Pacific's development will be driven by the rising universality of handheld gadgets that help augmented reality.
+
 ![Resim3](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/f51c6db8-ab28-49de-b23e-bba4a4bd67d8)
 
 Figure 3 - VR Market Statistics on Asia Pacific 
@@ -183,6 +185,7 @@ The Avcılar District National Education Directorate launched the "Sınıfta Ben
 The following succinctly describes the practice session observations made regarding the project's implementation: The instructor tells the class to "take your seats, get ready, let our friends at home watch and learn" before the live broadcast begins. All of the students in the classroom wave and say "good morning" to their friends who are receiving instruction at home as soon as the live broadcast starts. When asked if they are prepared to start going over the material, the students say, "Always, always, always." Additionally, the students in the classroom read aloud the content on the board for their friends who are receiving education at home because it may not be clearly visible through the camera. 
 Following the teacher's instructions, the students in the classroom say "see you later" and wave to their friends who are taking part in virtual reality goggles when the lesson comes to an end. 
 Students who receive their education from home and are unable to interact in person with their peers benefit from the encouragement and morale this teaching approach offers. Project Objective: Education and Socialization (Communication with Friends) Advantages: Contribution to Education, Motivation, and MoraleDisadvantages: Lack of Face-to-Face Communication, Limited Active Participation, Internet Connectivity (Data Limitation)   [7].
+
 ![Resim4](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/e73fcc4d-9411-422d-a6c4-73677923b6c1)
 
 Figure 4 - Some Photos from “Sınıfta Ben de Varım”
@@ -207,6 +210,7 @@ Students work on a project at one point in the project process that uses Class V
 ### Science Lessons and Green Roofs: 
 
 Students are tasked with creating a city that lowers carbon emissions in one example scenario. Students design the city within a budget by incorporating solar panels, wind turbines, colorful roof coverings, and other eco-friendly products using a digital simulation. They compute things like reduced carbon emissions, enhanced albedo effect, and historical significance. Using green roofs with plant coverings that act as carbon filters is one of the simulation's options for lowering carbon emissions [8]. 
+
 ![Resim5](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/bee39faf-3aec-4b4a-9f63-30763faba6d5)
 
 Figure 5 - VR Usage Example from a class
@@ -217,6 +221,7 @@ Figure 5 - VR Usage Example from a class
 
 Mondly is a mobile application that offers an innovative approach to language learning. The app distinguishes itself by promising to give users authentic dialogues in thirty different languages. But what sets Mondly apart is how it uses virtual reality (VR) technology to give students the opportunity to participate in these conversations. Unlike conventional language learning approaches, this application highlights how important it is to use the language in everyday contexts.
 Students can practice speaking the language in addition to listening to it through Mondly's virtual reality experience. This bolsters scientific studies that conclude that learning a language is best accomplished through use in authentic situations. By immersing users in a virtual language learning environment, virtual reality creates a realistic experience [9]. 
+
 ![Resim6](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/b2c89fc5-e850-4772-aaec-38748a078235)
 
 Figure 6 - Sample VR Screen
@@ -226,6 +231,7 @@ Figure 6 - Sample VR Screen
 ### Math in Virtual Reality
 
 Students are presented with abstract mathematical concepts in a 3D environment through the use of this application.This application aims to increase accessibility to the field of mathematics, particularly for those who learn best visually. It simplifies abstract mathematical ideas through the use of highly visual representations, giving students a better understanding. Students can use the application to help make abstract ideas more understandable and tangible [10] .
+
 ![Resim7](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/58ea28c7-7a24-423d-aff9-928669dc4502)
 
 Figure 7 - Sample VR App UI 
@@ -237,6 +243,7 @@ Figure 7 - Sample VR App UI
 Among the companies that are leading the way in creating products for science labs to use virtual reality (VR) technology is IXR Labs. Science education could undergo a major revolution thanks to virtual reality. With the help of products from IXR Labs, students can perform scientific experiments in a virtual setting. Students are able to apply their theoretical knowledge and actively participate in laboratory experiments as a result. Virtual reality technology provides students with a more tangible understanding of abstract scientific concepts. 
 VR equipment specifically designed for science labs is available from IXR Labs. Students can conduct virtual laboratory experiments with these products. The capacity to conduct experiments in a variety of scientific domains, including engineering, chemistry, physics, biology, and more, is acquired by students. In order to improve learning outcomes, these products also give teachers the ability to monitor student progress and produce specialized content as needed. 
 The virtual reality products from IXR Labs have the potential to improve the efficacy and appeal of science education. Learning becomes more profound and enduring when students experience a sense of having carried out the experiments themselves. They also get to conduct experiments without having to worry about making mistakes, which is especially beneficial when safety is a major concern [11].
+
 ![Resim8](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/4b41a6ef-c679-4a6a-b0fc-1458726205ef)
 
 Figure 8 - A VR App from iXRLabs Company
@@ -268,44 +275,53 @@ Be that as it may, Jaron Lanier, the organizer behind VPL Exploration, authored 
 However, virtual worlds were being created by technologists prior to that time. The Sensorama in 1956 was one huge occasion. Morton Heilig previously worked in Hollywood in the film industry. He wanted to see if viewers could actually feel like they were "in" the movie. As part of the Sensorama experience, you "rode" a motorcycle through a realistic urban environment. Multisensory stimulation in the created "world" lets you see the road, hear the engine, feel the vibration, and smell the motor's exhaust. A head-mounted display device known as the Telesphere Mask was also granted a patent by Heilig in 1960. Numerous inventors would be inspired by his pioneering work. Another inventor, Ivan Sutherland, proposed "the Ultimate Display" in 1965, a head-mounted device that, according to him, would serve as a "window into a virtual world." The 1970s and 1980s were a very exciting time in the field. Improvements in optics agreed with endeavors to make haptic criticism frameworks and different devices for computer generated reality route. For example, the Virtual Connection point Climate Workstation (VIEW) framework at NASA Ames Exploration Center empowered haptic cooperation during the 1980s by joining gloves and a head-mounted device[13]. The sci-fi story Pygmalion's Displays was distributed by Stanley Weinbaum in 1935. The hero of the story wears goggles that take him to a made-up world with holographic accounts and proper tactile excitement. Because it accurately predicted the goals and accomplishments of the future, some people believe that this story is where the concept of virtual reality (VR) originated. However, due to the fact that the earliest VR-related technological advancements occurred in the 1830s, our timeline begins in 1838. 
 In addition to being the first person to describe stereopsis in 1838, Sir Charles Wheatstone was also awarded the Royal Medal of the Royal Society in 1840 for his work on binocular vision, which ultimately resulted in the development of the stereoscope. 
 According to the findings, the brain creates the illusion of depth and three dimensions in an image by combining two images of the same object taken with each eye. Wheatstone had the option to foster the principal sort of stereoscope because of this innovation. To reflect a side-view image, it used two mirrors that were 45 degrees away from the user's eyes.
+
+
 ![Resim9](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/c8817b91-187e-4afa-8656-3611a3f0ec07)
 
 Figure 9 - The Wheatstone mirror stereoscope. 
 
 Morton Heilig, a cinematographer, created the first VR device in 1956 and patented it in 1962. It was called the Sensorama. The large booth could hold up to four people at once. It stimulated the senses with full-color 3D video, sound, vibrations, scent, and atmospheric effects like wind, among other technologies.
 This was done with scent generators, a vibrating chair, stereo speakers, and a stereo 3D screen. Heilig wished to totally lower watchers in their movies since he accepted that the Sensorama was the "film representing things to come". Six short films were made for it.
+
 ![Resim10](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/4b8e2c49-0a30-48ce-ab22-a50d7c64f593)
 
 Figure 10 - The Sensorama VR machine
 
 In 1968, Sutherland and his student Bob Sproull created the first headgear for virtual reality, The Sword of Damocles. This head-mount was extremely essential, simply ready to show fundamental virtual wire-outline shapes, and it was associated with a PC rather than a camera. These 3D models changed perspective when the user moved their head because of the tracking system.
 It was never developed beyond a lab project because it was too heavy for users to wear comfortably and needed to be strapped in because it was suspended from the ceiling.
+
 ![Resim11](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/f6a3ea03-90b9-41cc-bc18-0ff11abf933f)
 
 Figure 11 - First VR Applications from History
 
 For military use, McDonnell-Douglas Partnership consolidated computer generated simulation (VR) into its headgear, the Fundamental protective cap, in 1979. The pilot's eye movements were tracked by the HMD's head tracker to match computer-generated images.
+
 ![Resim12](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/327f7625-62e6-4d6e-a40a-17defd94e33b)
 
 Figure 12 - Another Usage of VR from the history
 
 Subsequent to being granted an agreement by NASA to make the sound part of the Virtual Climate Workstation Task (VIEW), a space explorer preparing computer generated reality test system, Scott Cultivate laid out Precious stone Stream Designing Inc. in 1989. Continuous binaural 3D sound handling was created through this company.Based on VPL's DataGlove, Mattel, Inc. presented the Power Glove. Because of its trouble of purpose, the Power Glove, a regulator frill for the Nintendo Theater setup, was rarely exceptionally well known.
+
 ![Resim13](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/efbc2681-c9b1-4c0c-9fd9-b92e642c5ef5)
 
 Figure 13 - A glass developed by NASA
 
 Luckey raised $2.4 million through a Kickstarter campaign in 2012 for the Oculus Rift.
+
 ![Resim14](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/77c9ab94-f198-49de-bb97-0248cb63abb9)
 
 Figure 14 - Oculus VR Glass
 
 In 2014, Oculus VR was purchased by Facebook for $2 billion (see Figure 14). This was an essential point throughout the entire existence of computer generated reality since it immediately took off. Project Morpheus, a virtual reality headset for the PlayStation 4 (PS4), was announced by Sony. Cardboard, a low-cost, do-it-yourself stereoscopic smartphone viewer, was introduced by Google. The Samsung Gear VR, a headgear that uses a Samsung Galaxy smartphone to display content, was unveiled by Samsung. People started experimenting with VR's potential and adding cutting-edge accessories as more people became interested. Cratesmith, one of these developers, recreated a Back to the Future scene involving hoverboards by combining the Oculus Rift with a Wii balance board.
 Forbes declares that 2019 will be "The Year Virtual Reality Gets Real." Oculus Quest, Facebook's standalone headset, sparked a lot of interest and buzz, selling out in several stores and bringing in $5 million from content sales. The shift from tethered to standalone VR headsets reflected a shift in the immersive ecosystem due to their greater ease of use for common consumers. More than one million VR headsets are now connected to Steam each month, a first for the platform, according to Road to VR. The Labo was introduced by Nintendo on April 12: Nintendo Switch VR kit for the VR market. In March, Beat Saber became the first app to sell one million or more copies in less than a year, making history.
+
 ![Resim15](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/fe77eb69-bea9-43ed-9ed5-c65c14a45e27)
 
 Figure 15 - Nintendo VR Glasses
 
 Apple announced its entry into the virtual reality (VR) market in 2023 with the launch of the Apple Vision Pro, a forthcoming mixed-reality headset, on June 5, 2023, at its 2023 Worldwide Developers Conference (WWDC). The headset will sell for $3,499.
+
 ![Resim16](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/38f5f745-f580-4cf9-a621-ee8c6f1413f4)
 
 Figure 16 - Meta announced the Meta Quest 3 on June 1, 2023. The headset will sell for $499 [14] 
