@@ -236,25 +236,46 @@ Activity Diagram :
 # 5. Interface Design
 ## 5.1 Web Application
 ### 5.1.1 Sign Up Page
- eklenecek
+
+![1](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/3d4166b5-74e5-4b6c-b68b-7c49c7fef203)
+
 
 ### 5.1.2 Login Page
 
- eklenecek
+![2](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/7141076f-4963-4e60-8ad1-eaf5ab2d79bd)
+
+
 
 ### 5.1.3 Dashboard
 
- eklenecek
+![3](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/e298f092-01ae-4675-9b02-33de7c806175)
+
 
 ### 5.1.4 Test Page
 
- eklenecek
+![4](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/2503ccf1-0e55-4593-9180-848f1805a4fb)
+
 
 ### 5.1.5 VR Simulation Video Page
- eklenecek
+
+![5](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/2f0fe7f5-73bd-4952-a1c8-73bf1f1d951a)
+
 
 ## 5.2 Mobile Application
- eklenecek
+
+![6](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/49bc0d56-7cb4-4153-9a07-b2ce362a2ca9)
+![7](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/41b132b8-8c99-4712-b48a-dd50d3c1421d)
+
+
+![8](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/81b749e7-f5e0-4840-ba88-2b754fa88a64)
+![9](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/6df9a86c-afd7-4bae-a8fb-a0d0a63cb3f4)
+
+![10](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/b756109a-4e92-41d9-a23c-27316498cbda)
+![11](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/ea7efae5-1d67-4a10-913a-4130fe94e0fd)
+
+![12](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/c905a6c6-45f6-404a-b73e-d463f6d19ca1)
+![13](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/5034d867-ee1b-483d-bf34-67fc248e8cd6)
+
 
 
 
