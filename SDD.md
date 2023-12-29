@@ -170,16 +170,73 @@ Data Layer:
 # 4. System Modeling
 ## 4.1 Take Quizzes and Tests
 
+Sequence Diagram :
+
+
+Activity Diagram :
 
 
 
 
+## 4.2 Course Video Learning	
+
+
+Sequence Diagram :
+
+
+Activity Diagram :
+
+
+## 4.3 Purchasing Course	
+
+
+Sequence Diagram :
+
+
+Activity Diagram :
+
+
+
+## 4.4 Update Profile
+
+
+Sequence Diagram :
+
+
+Activity Diagram :
+
+
+
+## 4.5 VR System Interaction
+
+
+
+Sequence Diagram :
+
+
+Activity Diagram :
 
 
 
 
+# 5. Interface Design
+## 5.1 Web Application
+### 5.1.1 Sign Up Page
+
+### 5.1.2 Login Page
+
+### 5.1.3 Dashboard
+
+### 5.1.4 Test Page
+
+### 5.1.5 VR Simulation Video Page
+
+
+## 5.2 Mobile Application
 
 
 
+
+## 5.3 VR Application
 
 
