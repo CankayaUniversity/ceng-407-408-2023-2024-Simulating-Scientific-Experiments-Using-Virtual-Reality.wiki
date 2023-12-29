@@ -169,53 +169,67 @@ Data Layer:
 
 # 4. System Modeling
 ## 4.1 Take Quizzes and Tests
- eklenecek
+
 Sequence Diagram :
+
+![1](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/31e3777a-ad4c-4e65-aab4-3492faf024af)
 
 
 Activity Diagram :
+
+![2](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/132f73e9-916d-44a8-b1db-cbd1e2632b94)
+
 
 
 
 
 ## 4.2 Course Video Learning	
- eklenecek
+
 
 Sequence Diagram :
 
+![3](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/1b67cdc1-98d8-4999-959b-b085674c6859)
 
 Activity Diagram :
+
+![4](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/c189aa51-5938-4213-b1a0-6dddc32b0869)
 
 
 ## 4.3 Purchasing Course	
 
- eklenecek
 Sequence Diagram :
 
+![5](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/e71b1d75-2b0d-4216-b7b2-0e14849b2c98)
 
 Activity Diagram :
 
+![6](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/fc2f6e08-531b-4f18-a690-fb82615e3bf9)
 
 
 ## 4.4 Update Profile
 
- eklenecek
+
 Sequence Diagram :
+
+![7](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/e6372474-7013-42c7-806d-d1103ae3cd60)
 
 
 Activity Diagram :
 
+![8](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/44b1c027-3db0-49c6-80b8-fd5dd8586211)
 
 
 ## 4.5 VR System Interaction
 
- eklenecek
 
 Sequence Diagram :
+
+![9](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/ee2adef3-56b9-4685-b165-d1a8b83d2f01)
 
 
 Activity Diagram :
 
+![10](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/38bd3d67-8196-44f4-95df-b7a559243a27)
 
 
 
