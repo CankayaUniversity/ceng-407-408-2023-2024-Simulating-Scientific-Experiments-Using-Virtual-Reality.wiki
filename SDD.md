@@ -57,7 +57,7 @@ This Software Design Description (SDD) document serves as a blueprint for the pl
 
 ## 1.2 Definitions
 
-
+ eklenecek
 
 
 # 2. System Overview
@@ -162,14 +162,14 @@ Data Layer:
 
 
 
-
+ eklenecek
 
 
 
 
 # 4. System Modeling
 ## 4.1 Take Quizzes and Tests
-
+ eklenecek
 Sequence Diagram :
 
 
@@ -179,7 +179,7 @@ Activity Diagram :
 
 
 ## 4.2 Course Video Learning	
-
+ eklenecek
 
 Sequence Diagram :
 
@@ -189,7 +189,7 @@ Activity Diagram :
 
 ## 4.3 Purchasing Course	
 
-
+ eklenecek
 Sequence Diagram :
 
 
@@ -199,7 +199,7 @@ Activity Diagram :
 
 ## 4.4 Update Profile
 
-
+ eklenecek
 Sequence Diagram :
 
 
@@ -209,7 +209,7 @@ Activity Diagram :
 
 ## 4.5 VR System Interaction
 
-
+ eklenecek
 
 Sequence Diagram :
 
@@ -222,21 +222,28 @@ Activity Diagram :
 # 5. Interface Design
 ## 5.1 Web Application
 ### 5.1.1 Sign Up Page
+ eklenecek
 
 ### 5.1.2 Login Page
 
+ eklenecek
+
 ### 5.1.3 Dashboard
+
+ eklenecek
 
 ### 5.1.4 Test Page
 
-### 5.1.5 VR Simulation Video Page
+ eklenecek
 
+### 5.1.5 VR Simulation Video Page
+ eklenecek
 
 ## 5.2 Mobile Application
-
+ eklenecek
 
 
 
 ## 5.3 VR Application
 
-
+ eklenecek
