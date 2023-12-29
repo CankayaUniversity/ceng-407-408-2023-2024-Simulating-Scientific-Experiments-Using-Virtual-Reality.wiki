@@ -56,8 +56,10 @@ The VR Enhanced Science Learning Platform aspires to be a comprehensive educatio
 This Software Design Description (SDD) document serves as a blueprint for the platform's software architecture, delineating key components and their interactions. By documenting the intricacies of the software design, this document aims to guide developers, stakeholders, and educators in understanding the underlying structure that enables the platform's immersive and flexible learning experiences. Through this meticulous design, the VR Enhanced Science Learning Platform endeavors to inspire a new era of interactive and transformative education, empowering students to grasp complex scientific principles with enthusiasm and confidence.
 
 ## 1.2 Definitions
+![1](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/13aee182-50ed-4034-8919-1e5d242c39b7)
 
- eklenecek
+![2](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/7e163de6-c792-4313-8e60-225f0b2367c3)
+
 
 
 # 2. System Overview
