@@ -1,3 +1,7 @@
+    Ali Benna Ağaç, Emre Gülkanat, Burhan Yiğit Özok, Enes Yağız Yılmaz
+    Department of Computer Engineering, Çankaya University
+    December 25, 2023, version 0.1
+
 # Table of Contents
 ***
 1. Introduction	
