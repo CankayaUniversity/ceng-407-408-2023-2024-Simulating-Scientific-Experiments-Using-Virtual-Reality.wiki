@@ -4,7 +4,6 @@
 
 
 # 1. Introduction
-
 ***
 The VR Enhanced Science Learning Platform is designed to provide an immersive and flexible learning experience for students in the fields of science, physics, and mathematics. The platform encompasses virtual science laboratories, spatial physics, mathematics modules, skill development simulations, and support for special education. This document outlines the software design of the platform, focusing on its architecture, key components, and interactions.
 
@@ -122,9 +121,7 @@ Backend (Application Layer):
 * Interaction: Communicates with the Learning Data Database for adaptive content storage.
 > Integration Controller:
 * Description: Orchestrates seamless data flow and communication between frontend and backend components.
-
 * Functionality: Manages synchronization of data across platforms and facilitates content delivery.
-
 * IFunctionality: Manages synchronization of data across platforms and facilitates content delivery.
 
 
