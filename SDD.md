@@ -2,55 +2,6 @@
     Department of Computer Engineering, Çankaya University
     December 25, 2023, version 0.1
 
-# Table of Contents
-***
-1. Introduction	
-
-1.1. Purpose	
-
-1.2. Definitions	
-
-2. System Overview	
-
-3. System Design	
-
-3.1. Architectural Design	
-
-3.2. Decomposition Description	
-	
-4. System Modeling	
-
-4.1. Take Quizzes and Tests	
-
-4.2. Course Video Learning	
-
-4.3. Purchasing Course	
-
-4.4. Update Profile	
-
-4.5. VR System Interaction	
-
-5. Interface Design	
-
-5.1. Web Application
-
-5.1.1. Sign Up Page
-
-5.1.2. Login Page
-
-5.1.3. Dashboard
-
-5.1.4. Test Page
-
-5.1.5. VR Simulation Video Page	
-
-5.2. Mobile Application
-
-5.2.1 Login and Sign Up Pages
-
-5.2.2 Courses Page
-
-5.2.3 Tests and Videos Pages	
 
 # 1. Introduction
 
