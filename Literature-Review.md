@@ -2,40 +2,10 @@
     Department of Computer Engineering, Çankaya University
     December 03, 2023, version 0.1
 
-
-***
-
 ## Abstract
 
 The purpose of this study is to examine and analyze an educational platform developed to support secondary school students' science learning. In particular, the focus is on how this platform is enriched with virtual reality (VR) technology and how mobile and web application platforms are integrated. Addressing the limitations of traditional methods in teaching science for secondary school students is the main motivation for this study. Virtual reality technology has the potential to present students with abstract concepts through a concrete experience, enhance visual learning, and encourage student engagement. Therefore, the study examined in detail how this technology can enrich students' science learning and improve teaching materials. This study will be an important reference source for researchers and educators on how VR technology and digital platforms can be used to improve science education in the future. 
 
-
-***
-
-## Table of Contents
-
-1. Introduction
-1. Educational Aspect of the Project
-1. Application Examples of VR Technology in Education
-1. Science Laboratories
-1. Historical and Cultural Simulations
-1. VR Related Statistics, Market Sizes
-1. Virtual Reality (VR) Market Report Scope
-1. Educational Applications Using VR Technology for Secondary School Students
-1. “Sınıfta Ben de Varım” Project
-1. ClassVR
-1. Mondly – Learn Languages in VR
-1. Math in Virtual Reality
-1. IXR Labs: The Future of Science Laboratories with Virtual Reality
-1. Technological Dimension
-1. VR (Virtual Reality)
-1. What is Virtual Reality?
-1. History of Virtual Reality
-1. VR Development Environments
-1. Conclusion
-1. References
-
-***
 
 ## Introduction
 
