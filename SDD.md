@@ -1,10 +1,3 @@
-# Software Design Description of Simulating Scientific Experiments Using Virtual Reality
-Ali Benna Ağaç, Emre Gülkanat, Burhan Yiğit Özok, Enes Yağız Yılmaz
-
-Department of Computer Engineering, Çankaya University
- 
-December 25, 2023, version 0.1
-
 # Table of Contents
 ***
 1. Introduction	
@@ -20,8 +13,6 @@ December 25, 2023, version 0.1
 3.1. Architectural Design	
 
 3.2. Decomposition Description	
-
-3.2.1. Class Diagram
 	
 4. System Modeling	
 
@@ -37,11 +28,25 @@ December 25, 2023, version 0.1
 
 5. Interface Design	
 
-5.1. Web Application	
+5.1. Web Application
 
-5.2. Mobile Application	
+5.1.1. Sign Up Page
 
-5.3. VR Application	
+5.1.2. Login Page
+
+5.1.3. Dashboard
+
+5.1.4. Test Page
+
+5.1.5. VR Simulation Video Page	
+
+5.2. Mobile Application
+
+5.2.1 Login and Sign Up Pages
+
+5.2.2 Courses Page
+
+5.2.3 Tests and Videos Pages	
 
 # 1. Introduction
 
@@ -56,9 +61,34 @@ The VR Enhanced Science Learning Platform aspires to be a comprehensive educatio
 This Software Design Description (SDD) document serves as a blueprint for the platform's software architecture, delineating key components and their interactions. By documenting the intricacies of the software design, this document aims to guide developers, stakeholders, and educators in understanding the underlying structure that enables the platform's immersive and flexible learning experiences. Through this meticulous design, the VR Enhanced Science Learning Platform endeavors to inspire a new era of interactive and transformative education, empowering students to grasp complex scientific principles with enthusiasm and confidence.
 
 ## 1.2 Definitions
-![1](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/13aee182-50ed-4034-8919-1e5d242c39b7)
 
-![2](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/7e163de6-c792-4313-8e60-225f0b2367c3)
+**VR Enhanced Science Learning Platform :** The comprehensive educational system designed to offer immersive and flexible learning experiences for students in science, physics, and mathematics.
+
+**Immersive Learning:** An educational approach that creates a deeply engaging and realistic learning environment, often leveraging virtual reality (VR) technology for a heightened experience.
+
+**Virtual Science Laboratories:** Simulated environments within the VR platform that replicate real-world science laboratories, allowing students to conduct experiments and explore scientific concepts.
+
+**Spatial Physics Modules:** Educational modules that utilize VR technology to demonstrate and teach principles related to spatial physics, enhancing students' understanding of spatial relationships.
+
+**Mathematics Modules:** Specialized sections of the platform focusing on mathematical concepts and problem-solving, providing interactive and visual learning experiences for students.
+
+**Skill Development Simulations:** Virtual scenarios designed to enhance practical skills related to science, physics, and mathematics, allowing students to apply theoretical knowledge in simulated real-world situations.
+
+**Special Education Support:** Features and accommodations within the platform catering to diverse learning needs, ensuring accessibility and adaptability for students with special educational requirements.
+
+**Architecture:** The high-level structure of the software, encompassing the arrangement and interaction of key components within the VR Enhanced Science Learning Platform.
+
+**Key Components:** Fundamental elements and modules that constitute the VR Enhanced Science Learning Platform, including the VR Simulation Engine, Quiz and Test Module, Skill Development Simulations, and more.
+
+**Frontend:** The user interface and presentation layer of the VR Enhanced Science Learning Platform, responsible for displaying content and facilitating interactions for users.
+
+**Backend:** The server-side logic and data processing components of the VR platform, managing data storage, business logic, and interactions with databases and external systems.
+
+**Mobile App:** The application designed for mobile devices, providing users with on-the-go access to educational content, quizzes, tests, and other features of the VR Enhanced Science Learning Platform.
+
+**Server:** The central computing system that hosts and delivers the VR Enhanced Science Learning Platform, managing requests, processing data, and ensuring the overall functionality and connectivity of the system.
+
+
 
 
 
@@ -160,14 +190,6 @@ Data Layer:
 * Description: Stores assets and data required for VR simulations.
 * Functionality: Ensures availability of simulation assets for the VR Simulation Engine.
 
-## 3.2.1 Class Diagram
-
-
-
- eklenecek
-
-
-
 
 # 4. System Modeling
 ## 4.1 Take Quizzes and Tests
@@ -180,9 +202,6 @@ Sequence Diagram :
 Activity Diagram :
 
 ![2](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/132f73e9-916d-44a8-b1db-cbd1e2632b94)
-
-
-
 
 
 ## 4.2 Course Video Learning	
@@ -265,13 +284,15 @@ Activity Diagram :
 
 ## 5.2 Mobile Application
 
+### 5.2.1 Login and Sign Up Pages
 ![6](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/49bc0d56-7cb4-4153-9a07-b2ce362a2ca9)
 ![7](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/41b132b8-8c99-4712-b48a-dd50d3c1421d)
 
-
+### 5.2.2 Courses Page
 ![8](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/81b749e7-f5e0-4840-ba88-2b754fa88a64)
 ![9](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/6df9a86c-afd7-4bae-a8fb-a0d0a63cb3f4)
 
+### 5.2.3 Tests and Videos Pages
 ![10](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/b756109a-4e92-41d9-a23c-27316498cbda)
 ![11](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/ea7efae5-1d67-4a10-913a-4130fe94e0fd)
 
@@ -279,8 +300,3 @@ Activity Diagram :
 ![13](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/5034d867-ee1b-483d-bf34-67fc248e8cd6)
 
 
-
-
-## 5.3 VR Application
-
- eklenecek
