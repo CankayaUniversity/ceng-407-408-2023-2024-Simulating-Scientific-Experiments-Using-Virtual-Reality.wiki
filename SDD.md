@@ -142,6 +142,8 @@ Data Layer:
 * Description: Stores assets and data required for VR simulations.
 * Functionality: Ensures availability of simulation assets for the VR Simulation Engine.
 
+## 3.2.1 Class Diagram
+![WhatsApp Image 2024-01-04 at 21 13 53](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/98277934/b3a42c87-316b-45bc-ba9a-d4903470b864)
 
 # 4. System Modeling
 ## 4.1 Take Quizzes and Tests
