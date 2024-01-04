@@ -246,7 +246,16 @@ Exceptional Conditions: In case of technical issues or system errors during the 
 
 **Level 0 DFD**
 
+A Level 0 Data Flow Diagram (DFD) provides an overview of the entire system and its main processes without delving into details. In this case, the primary components are the user, server and the VR Enhanced Science Learning Platform. Below is a textual representation of a Level 0 DFD for this project
+
 ![Resim6](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/98277934/82e8a6a1-c5c1-4c08-bf43-595f5248dd58)
+
+**Level 1 DFD**
+
+In the Level 1 Data Flow Diagram, the scenario and requirements are generally preserved, but they are examined in more depth.
+
+![Başlıksız Diyagram drawio (14)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/98277934/eb39fd4b-738b-4662-af45-47afe8e8b5ad)
+
 
 # 6. Other Requirements
 ## 6.1. Documentation Requirements
