@@ -1,1 +1,1 @@
-You can download the CENG 407 - Project Report of our project from [here](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/files/13849731/CENG407.-.Project.Report.pdf)
+You can download the CENG 407 - Project Report (pdf file) of our project from [here](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/files/13849731/CENG407.-.Project.Report.pdf)
