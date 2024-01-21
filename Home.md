@@ -10,8 +10,6 @@ digital platforms can be used to improve science education in the future.
 
 [CENG 407 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/wiki/CENG-407-%E2%80%90-Project-Report)
 
-[CENG 407 Project Presentation]( )
-
 [Literature Review (LR)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/wiki/Literature-Review)
 
 [Software Requirement Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/wiki/SRS)
