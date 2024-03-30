@@ -468,11 +468,9 @@ Navigational process through the Solar System with emphasis on Earth and Moon re
 | Estimated Time Needed  | 15-20 minutes                                  |
 | Dependency             | Correctly functioning simulation software, calibrated VR equipment. |
 | Setup                  | Initialize the simulation with all necessary electrical components available. |
-| Procedure              |   1. Use VR controllers to place components on a virtual breadboard.
-  2. Connect components to form a circuit that would theoretically conduct electricity.
-  3. Activate the circuit and check for the expected outcome (e.g., a light bulb lighting up).
- |
-|                        | Observe the feedback from the simulation and ensure it guides the user to correct the error. |
+| Procedure              | Use VR controllers to place components on a virtual breadboard.|
+|              | Connect components to form a circuit that would theoretically conduct electricity.|
+|              | Activate the circuit and check for the expected outcome (e.g., a light bulb lighting up).|
 | Cleanup                | Document the type of errors and feedback received for later analysis. |
 
 ## 8.20. EC.02
