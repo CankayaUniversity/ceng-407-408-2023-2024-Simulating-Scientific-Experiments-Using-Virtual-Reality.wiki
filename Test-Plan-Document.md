@@ -118,27 +118,27 @@ Navigational process through the Solar System with emphasis on Earth and Moon re
 
 ## 7.5. Work and Energy Simulation
 
-| TC_ID | Requirement   | Priority | Scenario Description                                                 |
-|-------|---------------|----------|-----------------------------------------------------------------------|
-| WE.01 | Correct Physics | High     | User performs an experiment that demonstrates the conversion of work into energy |
-| WE.02 | User Engagement | High     | User interacts with various objects within the simulation to apply forces and measure work done |
-| WE.03 | Error Handling  | High     | Simulation responds correctly to user input that violates the laws of physics (e.g., applying force in the wrong direction) |
+| TC_ID | Requirement            | Priority | Scenario Description                                                 |
+|-------|------------------------|----------|-----------------------------------------------------------------------|
+| WE.01 | Accurate Physics Model | High     | User performs an experiment that demonstrates the conversion of work into energy |
+| WE.02 | Interactive Environment| High     | User interacts with various objects within the simulation to apply forces and measure work done |
+| WE.03 | Valid Response to Errors| High     | Simulation responds correctly to user input that violates the laws of physics (e.g., applying force in the wrong direction) |
 
 ## 7.6. Electric Circuit Simulation
 
-| TC_ID | Requirement | Priority | Scenario Description                                          |
-|-------|-------------|----------|---------------------------------------------------------------|
-| EC.01 | High        | High     | Connect a simple circuit using VR controllers and validate the flow of electricity |
-| EC.02 | High        | High     | Incorrectly connect a circuit and expect an error or guidance message            |
-| EC.03 | High        | High     | Replace a component in the circuit and observe correct change in behavior        |
+| TC_ID | Requirement             | Priority | Scenario Description                                          |
+|-------|-------------------------|----------|---------------------------------------------------------------|
+| EC.01 | Circuit Completion Check| High     | Connect a simple circuit using VR controllers and validate the flow of electricity |
+| EC.02 | Error Feedback          | High     | Incorrectly connect a circuit and expect an error or guidance message            |
+| EC.03 | Component Interaction   | High     | Replace a component in the circuit and observe correct change in behavior        |
 
 ## 7.7. Solar System Simulation
 
-| TC_ID | Requirement | Priority | Scenario Description                                                   |
-|-------|-------------|----------|------------------------------------------------------------------------|
-| SS.01 | High        | High     | Navigate from Earth to Moon and observe accurate spatial relationships |
-| SS.02 | High        | High     | Enter incorrect navigational commands and receive corrective feedback  |
-| SS.03 | High        | High     | Interact with Earth's atmosphere to trigger educational content        |
+| TC_ID | Requirement              | Priority | Scenario Description                                                   |
+|-------|--------------------------|----------|------------------------------------------------------------------------|
+| SS.01 | Accurate Spatial Modeling| High     | Navigate from Earth to Moon and observe accurate spatial relationships |
+| SS.02 | Navigational Error Handling | High  | Enter incorrect navigational commands and receive corrective feedback  |
+| SS.03 | Educational Interactivity| High     | Interact with Earth's atmosphere to trigger educational content        |
 
 # 8. Detailed Test Cases
 ## 8.1. SU.01
@@ -412,15 +412,4 @@ Navigational process through the Solar System with emphasis on Earth and Moon re
 |                        | Click “My Profile”               |
 |                        | Access the page where you can see in detail the scores you have received from the tests you have solved so far.      |
 | Cleanup                | Close the application                          |
-
-## 8.16. WE.01
-
-| TC_ID | Purpose                                      | Requirements                              | Priority | Estimated Time | Dependency | Setup                                     | Procedure                                                                                                                                                                                                                                                                                                       | Cleanup                  |
-|-------|----------------------------------------------|-------------------------------------------|----------|----------------|------------|-------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------|
-| WE.01 | Validate the physics of work and energy conversion within the simulation | Accurate physics engine and responsive VR interaction | High     | 3-5 min        | VR headset and controllers must be functional and calibrated | User should be in a quiet space suitable for VR activities with the Quest 2 headset and controllers calibrated | 1. Start the Work and Energy VR simulation.<br>2. Select an experiment demonstrating the conversion of work into kinetic energy (e.g., pushing a block up an inclined plane).<br>3. Follow the instructions to apply force to the block using VR controllers.<br>4. Observe and record the energy conversion as indicated by the simulation's feedback.<br>5. Validate that the simulation's output (energy measurement) matches the expected outcome. | Reset the experiment to its initial state for retesting or further experiments. |
-
-
-
-
-
 
