@@ -71,6 +71,15 @@ The process of the user solving any of the quizzes listed as easy, medium and di
 ## 6.4. View Quiz Result
 The process of displaying the success status of the user as a result of the quizzes solved in the form of a detailed report
 
+## 6.5. Work and Energy Simulation
+Validation of the interactive Work and Energy simulation module within the VR environment.
+
+## 6.6. Electric Circuit Simulation
+Interactive engagement with the electric circuit simulation using VR controllers.
+
+## 6.7. Solar System Simulation
+Navigational process through the Solar System with emphasis on Earth and Moon relationships.
+
 # 7. Test Cases
 ## 7.1. Sign Up
 
@@ -106,6 +115,30 @@ The process of displaying the success status of the user as a result of the quiz
 | TC_ID         | Requirement           | Priority        |    Scenario Description                                  | 
 | ------------- | -------------         | -------------   |      -------------                                       | 
 | VQR.01         |                       | Low |  Click user menu and choose “My Profile”                | 
+
+## 7.5. Work and Energy Simulation
+
+| TC_ID | Requirement   | Priority | Scenario Description                                                 |
+|-------|---------------|----------|-----------------------------------------------------------------------|
+| WE.01 | Correct Physics | High     | User performs an experiment that demonstrates the conversion of work into energy |
+| WE.02 | User Engagement | High     | User interacts with various objects within the simulation to apply forces and measure work done |
+| WE.03 | Error Handling  | High     | Simulation responds correctly to user input that violates the laws of physics (e.g., applying force in the wrong direction) |
+
+## 7.6. Electric Circuit Simulation
+
+| TC_ID | Requirement | Priority | Scenario Description                                          |
+|-------|-------------|----------|---------------------------------------------------------------|
+| EC.01 | High        | High     | Connect a simple circuit using VR controllers and validate the flow of electricity |
+| EC.02 | High        | High     | Incorrectly connect a circuit and expect an error or guidance message            |
+| EC.03 | High        | High     | Replace a component in the circuit and observe correct change in behavior        |
+
+## 7.7. Solar System Simulation
+
+| TC_ID | Requirement | Priority | Scenario Description                                                   |
+|-------|-------------|----------|------------------------------------------------------------------------|
+| SS.01 | High        | High     | Navigate from Earth to Moon and observe accurate spatial relationships |
+| SS.02 | High        | High     | Enter incorrect navigational commands and receive corrective feedback  |
+| SS.03 | High        | High     | Interact with Earth's atmosphere to trigger educational content        |
 
 # 8. Detailed Test Cases
 ## 8.1. SU.01
