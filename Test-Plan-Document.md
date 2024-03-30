@@ -413,6 +413,13 @@ Navigational process through the Solar System with emphasis on Earth and Moon re
 |                        | Access the page where you can see in detail the scores you have received from the tests you have solved so far.      |
 | Cleanup                | Close the application                          |
 
+## 8.16. WE.01
+
+| TC_ID | Purpose                                      | Requirements                              | Priority | Estimated Time | Dependency | Setup                                     | Procedure                                                                                                                                                                                                                                                                                                       | Cleanup                  |
+|-------|----------------------------------------------|-------------------------------------------|----------|----------------|------------|-------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------|
+| WE.01 | Validate the physics of work and energy conversion within the simulation | Accurate physics engine and responsive VR interaction | High     | 3-5 min        | VR headset and controllers must be functional and calibrated | User should be in a quiet space suitable for VR activities with the Quest 2 headset and controllers calibrated | 1. Start the Work and Energy VR simulation.<br>2. Select an experiment demonstrating the conversion of work into kinetic energy (e.g., pushing a block up an inclined plane).<br>3. Follow the instructions to apply force to the block using VR controllers.<br>4. Observe and record the energy conversion as indicated by the simulation's feedback.<br>5. Validate that the simulation's output (energy measurement) matches the expected outcome. | Reset the experiment to its initial state for retesting or further experiments. |
+
+
 
 
 
