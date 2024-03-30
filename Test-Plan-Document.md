@@ -413,3 +413,71 @@ Navigational process through the Solar System with emphasis on Earth and Moon re
 |                        | Access the page where you can see in detail the scores you have received from the tests you have solved so far.      |
 | Cleanup                | Close the application                          |
 
+## 8.16. WE.01
+
+| TC_ID                  | WE.01                                          |
+|------------------------|-----------------------------------------------|
+| Purpose                | Ensure the simulation accurately demonstrates the physics of work and energy conversion. |
+| Requirements           | Accurate physics engine, interactive simulations, user feedback mechanisms. |
+| Priority               | High                                          |
+| Estimated Time Needed  | 10-15 minutes                                 |
+| Dependency             | Functioning VR equipment, stable software build. |
+| Setup                  | Ensure the VR environment is ready and the Work and Energy module is accessible. |
+| Procedure              | Start the Work and Energy simulation module.  |
+|                        | Perform a predefined set of actions that demonstrate work-energy principles. |
+|                        | Interact with the simulation objects to apply forces and create motion. |
+|                        | Observe the energy conversion and ensure it reflects realistic physics. |
+| Cleanup                | Reset the simulation for the next user or testing session. |
+
+## 8.17. WE.02
+
+| TC_ID                  | WE.02                                          |
+|------------------------|-----------------------------------------------|
+| Purpose                | Evaluate user engagement and interaction with the simulation. |
+| Requirements           | Intuitive interface, clear instructions, responsive controls. |
+| Priority               | High                                          |
+| Estimated Time Needed  | 15-20 minutes                                 |
+| Dependency             | Intact VR controllers, calibrated sensors.    |
+| Setup                  | Calibration of VR controllers and sensors before starting the simulation. |
+| Procedure              | Engage with various objects and tools within the simulation to perform work. |
+|                        | Apply different amounts of force and measure the work done using the simulation's tools. |
+|                        | Complete the experiment and review the summary or feedback provided by the simulation. |
+| Cleanup                | Clear the session data and prepare for the next set of interactions. |
+
+## 8.18. WE.03
+
+| TC_ID                  | WE.03                                          |
+|------------------------|-----------------------------------------------|
+| Purpose                | Verify the simulation's response to erroneous user inputs. |
+| Requirements           | Robust error handling, user guidance for correct physics interactions. |
+| Priority               | High                                          |
+| Estimated Time Needed  | 5-10 minutes                                  |
+| Dependency             | Simulation must have built-in error detection and messaging systems. |
+| Setup                  | Start with a scenario that is likely to induce user error. |
+| Procedure              | Attempt actions that go against the principles of work and energy, like pushing an object in a direction that it should not move. |
+|                        | Observe the feedback from the simulation and ensure it guides the user to correct the error. |
+| Cleanup                | Document the type of errors and feedback received for later analysis. |
+
+## 8.19. EC.01
+
+| TC_ID                  | WE.03                                          |
+|------------------------|-----------------------------------------------|
+| Purpose                | Test the functionality of creating an electric circuit within the VR simulation. |
+| Requirements           | Accurate simulation of electrical components and their interactions. |
+| Priority               | High                                          |
+| Estimated Time Needed  | 15-20 minutes                                  |
+| Dependency             | Correctly functioning simulation software, calibrated VR equipment. |
+| Setup                  | Initialize the simulation with all necessary electrical components available. |
+| Procedure              |   1. Use VR controllers to place components on a virtual breadboard.
+  2. Connect components to form a circuit that would theoretically conduct electricity.
+  3. Activate the circuit and check for the expected outcome (e.g., a light bulb lighting up).
+ |
+|                        | Observe the feedback from the simulation and ensure it guides the user to correct the error. |
+| Cleanup                | Document the type of errors and feedback received for later analysis. |
+
+## 8.20. EC.02
+
+## 8.21. EC.03
+
+## 8.22. WE.01
+
