@@ -399,7 +399,7 @@ Navigational process through the Solar System with emphasis on Earth and Moon re
 
 ## 8.15. VQR.01
 
-| TC_ID                  | TQ.04                                          |
+| TC_ID                  | VQR.01                                          |
 | -------------          | -------------                                  |
 | Purpose                | Viewing the quiz results       |
 | Requirements           |                                                |
