@@ -413,7 +413,7 @@ Navigational process through the Solar System with emphasis on Earth and Moon re
 |                        | Access the page where you can see in detail the scores you have received from the tests you have solved so far.      |
 | Cleanup                | Close the application                          |
 
-## 8.16. WE.01
+## 8.16. WE.01
 
 | TC_ID                  | WE.01                                          |
 |------------------------|-----------------------------------------------|
@@ -429,7 +429,7 @@ Navigational process through the Solar System with emphasis on Earth and Moon re
 |                        | Observe the energy conversion and ensure it reflects realistic physics. |
 | Cleanup                | Reset the simulation for the next user or testing session. |
 
-## 8.17. WE.02
+## 8.17. WE.02
 
 | TC_ID                  | WE.02                                          |
 |------------------------|-----------------------------------------------|
@@ -444,7 +444,7 @@ Navigational process through the Solar System with emphasis on Earth and Moon re
 |                        | Complete the experiment and review the summary or feedback provided by the simulation. |
 | Cleanup                | Clear the session data and prepare for the next set of interactions. |
 
-## 8.18. WE.03
+## 8.18. WE.03
 
 | TC_ID                  | WE.03                                          |
 |------------------------|-----------------------------------------------|
@@ -458,9 +458,9 @@ Navigational process through the Solar System with emphasis on Earth and Moon re
 |                        | Observe the feedback from the simulation and ensure it guides the user to correct the error. |
 | Cleanup                | Document the type of errors and feedback received for later analysis. |
 
-## 8.19. EC.01
+## 8.19. EC.01
 
-| TC_ID                  | WE.03                                          |
+| TC_ID                  | EC.01                                          |
 |------------------------|-----------------------------------------------|
 | Purpose                | Test the functionality of creating an electric circuit within the VR simulation. |
 | Requirements           | Accurate simulation of electrical components and their interactions. |
@@ -473,9 +473,46 @@ Navigational process through the Solar System with emphasis on Earth and Moon re
 |              | Activate the circuit and check for the expected outcome (e.g., a light bulb lighting up).|
 | Cleanup                | Document the type of errors and feedback received for later analysis. |
 
-## 8.20. EC.02
+## 8.20. EC.02
 
-## 8.21. EC.03
+| TC_ID                  | EC.02                                          |
+|------------------------|-----------------------------------------------|
+| Purpose                | Confirm that the simulation provides the correct error messages when circuits are built incorrectly. |
+| Requirements           | Error detection algorithms, informative user feedback. |
+| Priority               | High                                          |
+| Estimated Time Needed  | 10 minutes                                  |
+| Dependency             | Variety of electrical components with pre-programmed error states. |
+| Setup                  | Start with an incomplete or incorrectly set up circuit scenario. |
+| Procedure              | Incorrectly connect components within the simulation.|
+|              | Attempt to activate the circuit and observe any error messages or alerts that are triggered.|
+| Cleanup                | Record the error states and messages for quality assurance purposes. |
 
-## 8.22. WE.01
+## 8.21. SS.01
+
+| TC_ID                  | SS.01                                          |
+|------------------------|-----------------------------------------------|
+| Purpose                | Ensure the simulation provides an accurate representation of spatial relationships in the solar system. |
+| Requirements           | High-fidelity graphics, precise scaling, accurate celestial mechanics. |
+| Priority               | High                                          |
+| Estimated Time Needed  | 30 minutes                                  |
+| Dependency             | Advanced graphics processing capability, realistic solar system model. |
+| Setup                  | Launch the solar system simulation, focusing on Earth and Moon. |
+| Procedure              | Navigate the spacecraft from Earth towards the Moon.|
+|              | Observe and record the distance and size relationship between the two celestial bodies.|
+|              | Successfully land on the Moon's surface and conclude the navigation exercise.|
+| Cleanup                | Return to the main menu or shut down the simulation. |
+
+## 8.22. SS.02
+
+| TC_ID                  | SS.02                                          |
+|------------------------|-----------------------------------------------|
+| Purpose                | Examine the simulation's handling of incorrect navigation inputs and its ability to guide users accordingly. |
+| Requirements           | User guidance system, error prevention mechanisms, instructional feedback. |
+| Priority               | High                                          |
+| Estimated Time Needed  | 20 minutes                                  |
+| Dependency             | Pre-programmed navigational scenarios with potential user errors.|
+| Setup                  | Prepare a scenario with common navigational mistakes. |
+| Procedure              | Enter incorrect commands for spacecraft navigation.|
+|              | Assess the simulation's response and the guidance provided for correction.|
+| Cleanup                | Document the user experience when errors are made for future improvements.|
 
