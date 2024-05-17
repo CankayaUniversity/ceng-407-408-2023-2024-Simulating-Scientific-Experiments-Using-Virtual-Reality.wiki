@@ -24,9 +24,11 @@ Listed below are the system requirements required for this desktop application t
 
 There are two pages in the introduction section. When the user opens the application for the first time, the login page appears.
 
-[Login Page]![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/2d47f883-c7bb-4b80-9f2f-86794ba5f8f3)
-[Sign Up Page]
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/2d47f883-c7bb-4b80-9f2f-86794ba5f8f3)
+[Login Page]
+
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/73780a44-b6ee-4412-a7c0-03f47c62ab13)
+[Sign Up Page]
 
 If the user wants to create a new record, the register page opens.
 
