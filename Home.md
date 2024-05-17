@@ -22,7 +22,7 @@ digital platforms can be used to improve science education in the future.
 
 [Test Plan Document](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/wiki/Test-Plan-Document)
 
-[User Manuel]
+[User Manuel](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/wiki/User-Manuel)
 
 ## Team Members
 
