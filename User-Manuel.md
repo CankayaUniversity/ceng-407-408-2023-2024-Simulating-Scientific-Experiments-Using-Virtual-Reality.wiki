@@ -38,6 +38,7 @@ There is a section on this page where all videos are displayed. Users can also s
 
 [Main Page]
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/b020eee6-e51a-41d8-abc7-8c6b96b35f3c)
+
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/bd7b1a2e-c321-4ac3-8db9-caad1ae9f66a)
 
 ## Chose Class Page 
