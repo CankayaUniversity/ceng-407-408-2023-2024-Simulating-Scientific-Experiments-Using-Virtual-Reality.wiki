@@ -42,6 +42,7 @@ There is a section on this page where all videos are displayed. Users can also s
 
 ## Chose Class Page 
 Students are allowed to choose which class they study in
+
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/e6bfdce6-2d44-4371-bafe-f8a69650ce41)
 
 ## Chose Unite Page 
