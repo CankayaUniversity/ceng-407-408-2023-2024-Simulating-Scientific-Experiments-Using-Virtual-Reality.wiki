@@ -36,7 +36,6 @@ If the user wants to create a new record, the register page opens.
 
 There is a section on this page where all videos are displayed. Users can also search for videos by name using the search section. On the left side, there is a side menu that allows navigation to various sections of the application.
 
-[Main Page]
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/b020eee6-e51a-41d8-abc7-8c6b96b35f3c)
 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/bd7b1a2e-c321-4ac3-8db9-caad1ae9f66a)
