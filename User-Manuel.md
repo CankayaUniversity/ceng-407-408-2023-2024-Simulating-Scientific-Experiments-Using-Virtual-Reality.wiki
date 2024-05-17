@@ -63,7 +63,7 @@ The student can see  the unit quiz questions and question achievements
 
 
 ## Question Achievement
-The student can see the question achievements
+The student can see the question achievements when press the achievement button
 
 ![kazzanım](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Simulating-Scientific-Experiments-Using-Virtual-Reality/assets/69851748/34c05087-5b1b-460b-9c0f-cc578fa6b8a9)
 
